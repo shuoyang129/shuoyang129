@@ -14,7 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-My primary research focuses on the area of vision and language. Presently, I delve into the application of large language models (LLMs) across various tasks involving both vision and language, e.g., language-driven video understanding and open-vocabulary multi-label image recognition. Prior to this, my work revolved around hand detection, hand pose estimation, face recognition, and person re-identification. 
+My research lies at the intersection of computer vision, natural language, and robotics, with a recent focus on **Embodied AI**. I aim to build robots that can understand human instructions, perceive and reason about 3D environments, and act reliably in the physical world. My current work centers on:
+
+- **Robot Manipulation**: language-guided manipulation with robotic arms, and mobile manipulation with arm-equipped quadruped robots.
+- **Human-Robot Interaction**: interactive grounding that resolves ambiguous human instructions through dialogue.
+- **Multimodal Perception**: 3D visual grounding and 3D affordance understanding for actionable scene perception.
+
+Previously, I worked on language-driven video understanding and open-vocabulary image/video recognition, as well as hand detection, hand pose estimation, face recognition, and person re-identification.
 My publications can be found at Google Scholar <a href='https://scholar.google.com/citations?user=JJEEfUIAAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fshuoyang129%2Fshuoyang129.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
 <!-- Additionally, I maintain a keen interest in 3D vision encompassing reconstruction and understanding of 3D scenes. -->
 
@@ -33,7 +39,4 @@ My publications can be found at Google Scholar <a href='https://scholar.google.c
 - *2026.05* &nbsp;🎉🎉 An <a href="https://openreview.net/forum?id=tkOMvqB6E9"><span style="font-style: italic;">interactive 3D grounding framework and dataset</span></a> paper is accepted by <span style="color: #A93226;">ICML</span> 2026 (<span style="color: #A93226;">CCF-A</span> conference)!
 - *2025.12* &nbsp;🎉🎉 An <a href="https://www.sciencedirect.com/science/article/abs/pii/S0031320325016498"><span style="font-style: italic;">image-free multi-label image recognition</span></a> paper is accepted by <span style="color: #A93226;">Pattern Recognition</span> 2026 (<span style="color: #A93226;">中科院一区, JCR Q1, IF=7.6</span>)! 
 - *2025.06* &nbsp;🎉🎉 An <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Tian_LLM-enhanced_Action-aware_Multi-modal_Prompt_Tuning_for_Image-Text_Matching_ICCV_2025_paper.pdf"><span style="font-style: italic;">image-text matching</span></a> paper is accepted by <span style="color: #A93226;">ICCV</span> 2025 (<span style="color: #A93226;">CCF-A</span> conference)!
-- *2025.04* &nbsp;🎉🎉 A <a href="https://www.ijcai.org/proceedings/2025/0223.pdf"><span style="font-style: italic;">video visual relationship detection</span></a> paper is accepted by <span style="color: #A93226;">IJCAI</span> 2025 (<span style="color: #A93226;">CCF-A</span> conference)!
-- *2025.04* &nbsp;🎉🎉 A <a href="https://ieeexplore.ieee.org/abstract/document/10966052/"><span style="font-style: italic;">video visual relationship detection</span></a> paper is accepted by <span style="color: #A93226;">IEEE TPAMI</span> 2025 (<span style="color: #A93226;">CCF-A, 中科院一区, JCR Q1, IF=20.8</span>)!
-- *2025.01* &nbsp;🎉🎉 An <a href="https://crad.ict.ac.cn/article/cstr/32373.14.issn1000-1239.202440522"><span style="font-style: italic;">open-vocabulary multi-label action classification</span></a> paper is published in <span style="color: #A93226;">《计算机研究与发展》</span> 2025 (CCF-A Chinese, IF=2.65)! 
 - *Earlier news* &nbsp;See the [complete news archive](https://shuoyang129.github.io/#news) on my personal website.
