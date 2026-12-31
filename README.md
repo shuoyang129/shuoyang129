@@ -26,6 +26,9 @@ My publications can be found at Google Scholar <a href='https://scholar.google.c
 - DBLP: https://dblp.org/pid/78/1102-2.html
 
 ### 🔥 News
+- *2026.12* &nbsp;🎉🎉 A project on interactive disambiguation for embodied <span style="font-style: italic;">3D grounding</span> has been funded by the 2027 General Program of the <span style="color: #A93226;">Guangdong Basic and Applied Basic Research Foundation</span>!
+- *2026.12* &nbsp;🎉🎉 A <a href="https://arxiv.org/abs/2612.41753"><span style="font-style: italic;">multi-end-effector 3D affordance grounding benchmark</span></a> paper is accepted by <span style="color: #A93226;">AAAI</span> 2027 (<span style="color: #A93226;">CCF-A</span> conference)!
+- *2026.10* &nbsp;🎉🎉 A <a href="https://link.springer.com/article/10.1007/s11263-026-03083-9"><span style="font-style: italic;">language-driven action localization</span></a> paper is accepted by <span style="color: #A93226;">IJCV</span> 2026 (<span style="color: #A93226;">CCF-A, 中科院一区, JCR Q1, IF=10.3</span>)!
 - *2026.07* &nbsp;🎉🎉 An <a href="https://www.sciencedirect.com/science/article/pii/S1077314226002432"><span style="font-style: italic;">open-vocabulary multi-label action recognition</span></a> paper is accepted by <span style="color: #A93226;">CVIU</span> 2026 (<span style="color: #A93226;">CCF-B, JCR Q2, IF=3.6</span>)!
 - *2026.05* &nbsp;🎉🎉 An <a href="https://openreview.net/forum?id=tkOMvqB6E9"><span style="font-style: italic;">interactive 3D grounding framework and dataset</span></a> paper is accepted by <span style="color: #A93226;">ICML</span> 2026 (<span style="color: #A93226;">CCF-A</span> conference)!
 - *2025.12* &nbsp;🎉🎉 An <a href="https://www.sciencedirect.com/science/article/abs/pii/S0031320325016498"><span style="font-style: italic;">image-free multi-label image recognition</span></a> paper is accepted by <span style="color: #A93226;">Pattern Recognition</span> 2026 (<span style="color: #A93226;">中科院一区, JCR Q1, IF=7.6</span>)! 
